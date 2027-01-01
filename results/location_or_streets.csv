@@ -1,0 +1,7 @@
+service,from_location,from_streets
+School,0.9687,0.0313
+Healthcare,1.0265,-0.0265
+Pharmacy,1.0103,-0.0103
+Food market,1.0066,-0.0066
+Bank or ATM,1.0220,-0.0220
+Metro station,1.0762,-0.0762

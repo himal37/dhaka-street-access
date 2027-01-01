@@ -1,0 +1,7 @@
+service,openstreetmap,overture,either
+School,0.8706,0.9803,0.9849
+Healthcare,0.7750,0.9109,0.9266
+Pharmacy,0.7468,0.8110,0.8698
+Food market,0.8162,0.7400,0.8849
+Bank or ATM,0.8330,0.7369,0.8626
+All five,0.6685,0.6136,0.7844

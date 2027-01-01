@@ -1,0 +1,26 @@
+{
+ "older_residents": 634547,
+ "all_five_on_either_map_by_confidence": {
+  "0.4": 0.81,
+  "0.6": 0.7844,
+  "0.8": 0.715
+ },
+ "thanas_by_reading": {
+  "mostly a map gap": {
+   "size": 1,
+   "sum": 183880.0
+  },
+  "still low on both maps": {
+   "size": 9,
+   "sum": 3137494.0
+  },
+  "unclear": {
+   "size": 4,
+   "sum": 971451.0
+  },
+  "well served on OpenStreetMap": {
+   "size": 27,
+   "sum": 5986057.0
+  }
+ }
+}

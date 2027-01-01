@@ -1,0 +1,42 @@
+{
+ "people": 10278882.0,
+ "junctions": 42297,
+ "street_km": 4661.209749216196,
+ "circle_radius_m": {
+  "School": 750,
+  "Healthcare": 790,
+  "Pharmacy": 800,
+  "Food market": 790,
+  "Bank or ATM": 810,
+  "Metro station": 820
+ },
+ "detour": {
+  "School": 1.508213729897977,
+  "Healthcare": 1.438030560271647,
+  "Pharmacy": 1.4142488716956803,
+  "Food market": 1.439199157007376,
+  "Bank or ATM": 1.4186586985391767,
+  "Metro station": 1.3019939717134243
+ },
+ "models": {
+  "plain": {
+   "r2": 0.33969522463079926,
+   "squares": 961,
+   "moran_i": 0.34917120534084506,
+   "moran_p": 0.001
+  },
+  "within thanas": {
+   "r2": 0.4734323503143433,
+   "squares": 961,
+   "moran_i": 0.2008336475861825,
+   "moran_p": 0.001
+  }
+ },
+ "spearman_with_all_five": {
+  "all_five": 1.0,
+  "services_per_10k": 0.615,
+  "junctions_km2": 0.733,
+  "people_km2": 0.648,
+  "detour": 0.515
+ }
+}

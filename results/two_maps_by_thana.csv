@@ -1,0 +1,42 @@
+area,people,openstreetmap,overture,either,either_loose,either_strict,worst_service,city,osm_places,overture_places,reading
+Uttar Khan,97407.9447,0.0000,0.0209,0.1096,0.3711,0.0016,Pharmacy,Dhaka North,16,34,still low on both maps
+Demra,279144.7804,0.0000,0.0000,0.1589,0.2096,0.0623,Bank or ATM,Dhaka South,18,80,still low on both maps
+Khilkhet,204652.7776,0.0013,0.1461,0.2232,0.2683,0.0398,Pharmacy,Dhaka North,9,69,still low on both maps
+Jatrabari,546179.4110,0.1942,0.2283,0.3572,0.4259,0.1963,Bank or ATM,Dhaka South,88,134,still low on both maps
+Kadamtali,426833.1452,0.1971,0.2052,0.4106,0.4504,0.2439,Healthcare,Dhaka South,38,88,still low on both maps
+Turag,231711.5124,0.2314,0.1291,0.4318,0.4951,0.3106,Pharmacy,Dhaka North,76,61,still low on both maps
+Badda,843770.4748,0.3624,0.4212,0.5914,0.6511,0.4818,Bank or ATM,Dhaka North,187,267,still low on both maps
+Shah Ali,133443.4754,0.6027,0.3726,0.6335,0.6623,0.6217,Food market,Dhaka North,33,23,still low on both maps
+Sabujbagh,374350.3152,0.4996,0.5222,0.6836,0.6863,0.5250,Bank or ATM,Dhaka South,107,91,still low on both maps
+Dakshinkhan,315805.5295,0.2214,0.3616,0.6943,0.7574,0.3511,Pharmacy,Dhaka North,33,67,unclear
+Cantonment,118569.3805,0.5986,0.1862,0.7298,0.8067,0.6917,Pharmacy,Dhaka North,65,50,unclear
+Khilgaon,424132.5471,0.6328,0.6376,0.7699,0.7798,0.6765,Food market,Dhaka South,228,111,unclear
+Hazaribagh,211021.6432,0.7016,0.5398,0.7733,0.7733,0.7532,Bank or ATM,Dhaka South,101,57,well served on OpenStreetMap
+Kamrangir Char,43540.4472,0.8065,0.0000,0.8291,0.8902,0.8291,Pharmacy,Dhaka South,46,5,well served on OpenStreetMap
+Sher-e-Bangla Nagar,230043.8335,0.7374,0.5134,0.8386,0.8608,0.8301,Food market,Dhaka North,107,94,well served on OpenStreetMap
+Darus Salam,183879.7168,0.6473,0.6149,0.8703,0.9228,0.8634,Food market,Dhaka North,45,39,mostly a map gap
+Kafrul,443310.8681,0.8110,0.5981,0.8917,0.9117,0.8480,Pharmacy,Dhaka North,307,142,well served on OpenStreetMap
+Mohammadpur,412235.0360,0.8866,0.7327,0.9257,0.9266,0.9095,Bank or ATM,Dhaka North,516,235,well served on OpenStreetMap
+Tejgaon Ind. Area,112943.7773,0.4720,0.8234,0.9291,0.9548,0.5328,Food market,Dhaka North,19,38,unclear
+Pallabi,878525.8682,0.9121,0.8047,0.9590,0.9815,0.9193,Food market,Dhaka North,812,214,well served on OpenStreetMap
+Biman Bandar,19114.5496,0.7736,0.9352,0.9684,0.9707,0.9334,Pharmacy,Dhaka North,79,42,well served on OpenStreetMap
+Shahbagh,53529.0360,0.9648,0.9390,0.9742,0.9790,0.9689,Pharmacy,Dhaka South,123,106,well served on OpenStreetMap
+New Market,47476.3246,0.9132,0.9412,0.9749,1.0000,0.9749,Food market,Dhaka South,149,43,well served on OpenStreetMap
+Motijheel,156926.1748,0.9662,0.9671,0.9779,0.9779,0.9755,Food market,Dhaka South,174,169,well served on OpenStreetMap
+Gulshan,274291.0780,0.7879,0.9487,0.9871,0.9918,0.9259,Pharmacy,Dhaka North,457,368,well served on OpenStreetMap
+Uttara,222001.3045,0.8485,0.9682,0.9878,0.9907,0.9672,Pharmacy,Dhaka North,132,301,well served on OpenStreetMap
+Lalbagh,440452.7307,0.9366,0.7919,0.9905,0.9964,0.9905,Food market,Dhaka South,131,89,well served on OpenStreetMap
+Paltan,44566.9580,0.9917,0.9917,0.9917,0.9917,0.9917,Pharmacy,Dhaka South,44,93,well served on OpenStreetMap
+Bangshal,136920.6361,0.9927,0.9927,0.9927,0.9927,0.9927,Healthcare,Dhaka South,63,86,well served on OpenStreetMap
+Mirpur,578101.1546,0.9823,0.7835,0.9940,0.9945,0.9927,Food market,Dhaka North,276,219,well served on OpenStreetMap
+Sutrapur,156072.1934,0.9881,0.9911,0.9941,0.9970,0.9941,Healthcare,Dhaka South,159,90,well served on OpenStreetMap
+Tejgaon,114119.7367,0.9048,0.9569,0.9970,1.0000,0.9197,Pharmacy,Dhaka North,99,77,well served on OpenStreetMap
+Dhanmondi,141545.0557,0.9972,0.9972,0.9972,0.9972,0.9972,Pharmacy,Dhaka South,234,177,well served on OpenStreetMap
+Gendaria,101771.1078,0.9972,0.9528,0.9972,0.9972,0.9972,Healthcare,Dhaka South,152,39,well served on OpenStreetMap
+Ramna,157877.8441,0.9872,0.9839,0.9987,0.9987,0.9987,Bank or ATM,Dhaka South,263,145,well served on OpenStreetMap
+Shyampur,211841.7489,0.9882,0.3046,0.9987,0.9987,0.9987,Healthcare,Dhaka South,71,40,well served on OpenStreetMap
+Chak Bazar,185935.5453,0.9537,0.9854,1.0000,1.0000,1.0000,School,Dhaka South,20,45,well served on OpenStreetMap
+Kotwali,45472.1468,1.0000,1.0000,1.0000,1.0000,1.0000,School,Dhaka South,26,31,well served on OpenStreetMap
+Kalabagan,113755.2086,1.0000,1.0000,1.0000,1.0000,1.0000,School,Dhaka South,108,121,well served on OpenStreetMap
+Adabor,258779.4148,1.0000,0.8840,1.0000,1.0000,1.0000,School,Dhaka North,326,75,well served on OpenStreetMap
+Rampura,306829.5670,0.9984,0.9741,1.0000,1.0000,1.0000,School,Dhaka North,104,96,well served on OpenStreetMap

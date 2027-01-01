@@ -1,0 +1,12 @@
+geopandas
+pyarrow
+jupyter
+matplotlib
+networkx
+numpy
+osmnx
+pandas
+pyarrow
+rasterio
+scipy
+statsmodels

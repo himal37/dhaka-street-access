@@ -1,0 +1,8 @@
+service,"all residents, 1,200 m","older residents, 1,200 m","older residents, 700 m"
+School,0.9849,0.9855,0.9234
+Healthcare,0.9266,0.9296,0.7877
+Pharmacy,0.8698,0.8749,0.7171
+Food market,0.8849,0.8899,0.6957
+Bank or ATM,0.8626,0.8684,0.7060
+Metro station,0.1116,0.1112,0.0333
+All five,0.7844,0.7937,0.5424
