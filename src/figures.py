@@ -64,7 +64,7 @@ def metro_map(L):
     keys.append(Line2D([], [], color=T["ink"], linewidth=0.9, linestyle=(0, (4, 3)), label="1,200 m circle"))
     ax.legend(handles=keys, loc="lower left", fontsize=8.5, frameon=True, facecolor=T["paper"], edgecolor="none", framealpha=0.9)
     p = h["people"]
-    finish(fig, "Half the people inside metro circles are not within a real walk",
+    finish(fig, "Residents within a walk and within a circle of the metro",
            f"Metro Line 6. Circles reach {np.average(circle, weights=p):.0%} of residents; a 15 minute walk along streets reaches "
            f"{np.average(walk, weights=p):.0%}", "metro_map.png", 0.94, SOURCE + "\n" + PEOPLE.strip())
 
@@ -84,7 +84,7 @@ def circle_or_walk():
     ax.xaxis.set_major_formatter(lambda x, _: f"{x:.0%}")
     ax.grid(axis="y", visible=False)
     ax.legend(loc="lower center", ncols=2, fontsize=9, bbox_to_anchor=(0.5, 0.98))
-    finish(fig, "Circles overstate walking access for every service",
+    finish(fig, "Walking access by service: real walk and circle",
            "1,200 m is a 15 minute walk. Everyday services count only places on the map, so their shares are minimums",
            "circle_or_walk.png", 0.87)
 
@@ -125,8 +125,8 @@ def map_gaps():
     ax.yaxis.set_major_formatter(lambda x, _: f"{x:.0%}")
     ax.set(ylim=(-0.09, 1.13), xlabel="Everyday services on the map, per 10,000 residents (log scale)",
            ylabel="Residents with all five within 15 minutes")
-    finish(fig, "Thanas with low access are mostly the thinly mapped ones",
-           "Each dot is a thana, sized by residents. Low scores on the left may be gaps in the map, not in the city",
+    finish(fig, "Mapped services and access by thana",
+           "Each dot is a thana, sized by residents. Low scores on the left may come from missing map data",
            "map_gaps.png", 0.88)
 
 
@@ -144,7 +144,7 @@ def two_maps():
     ax.xaxis.set_major_formatter(lambda x, _: f"{x:.0%}")
     ax.grid(axis="y", visible=False)
     ax.legend(loc="lower center", ncols=2, fontsize=9, bbox_to_anchor=(0.45, 0.99))
-    finish(fig, "A second map lifts many thanas, but the outer ones stay low",
+    finish(fig, "Access by thana with one map and with two",
            "The thanas under 70% on OpenStreetMap. Places missing from both maps are still not counted", "two_maps.png", 0.9,
            "Places: OpenStreetMap contributors and Overture Maps, December 2026." + PEOPLE)
 
@@ -162,7 +162,7 @@ def metro_stations():
     ax.set(xlim=(0, 495), xlabel="Residents (thousands). Labels: share of the circle that a real walk reaches")
     ax.grid(axis="y", visible=False)
     ax.legend(loc="lower center", ncols=3, fontsize=8.5, bbox_to_anchor=(0.42, 0.99))
-    finish(fig, "Every metro station reaches far fewer people than its circle",
+    finish(fig, "Residents within a walk and within a circle of each station",
            "Line 6 stations from north to south. Catchments overlap, so people near two stations are counted at both",
            "metro_stations.png", 0.91)
 

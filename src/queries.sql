@@ -15,7 +15,7 @@ HAVING within_walk > 0
 ORDER BY within_walk DESC;
 
 -- name: circle_mistakes
--- For each service, how many people does a 1,200 m circle count who really walk further?
+-- For each service, how many people does a 1,200 m circle count although their walk is longer?
 SELECT w.service,
        ROUND(SUM(h.people)) AS miscounted_people,
        ROUND(SUM(h.people * w.walk_m) / SUM(h.people)) AS their_average_walk_m

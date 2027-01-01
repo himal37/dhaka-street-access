@@ -1,18 +1,18 @@
-# How far is a 15 minute walk in Dhaka?
+# Walking access to services and metro in Dhaka
 
-Planners often draw a circle around a metro station or a school and count everyone inside it. People walk along streets, not in straight lines. This project measures the difference for 10.3 million residents, using 4,661 km of Dhaka's streets.
+Access to a metro station or school is often estimated by drawing a circle around it and counting everyone inside. This ignores the street network. This project compares the circle with real walking distance for 10.3 million residents, using 4,661 km of Dhaka's streets.
 
-Personal practice project using methods I learned in my MS courses at East West University: Programming for Data Science, Statistical Methods and Database Management.
+Personal practice project applying methods from MS coursework at East West University: Programming for Data Science, Statistical Methods and Database Management.
 
 ## Main findings
 
-1. **About 11% of residents live within a 15 minute walk of a metro station. A circle says 22%.** That is 1.1 million people counted by mistake.
-2. **To match a real 1,200 m walk, draw a circle of about 800 m** (750 to 820 m, depending on the service).
-3. **A typical walk to an everyday service is 40 to 50% longer than the straight line.** More dead ends make it slightly longer: about 1% for every 10 percentage points.
-4. **How far away services are matters far more than street layout.** Nearly all the difference in walking distance between homes comes from distance, not from detours.
-5. **Part of the "service gap" is a gap in the map.** On OpenStreetMap, 67% of residents have all five everyday services within 15 minutes. Adding a second map raises this to 78%. Darus Salam goes from 65% to 87%.
-6. **Nine thanas with 3.1 million people stay low on both maps**, including Demra, Khilkhet, Jatrabari and Kadamtali. They are the best places for a field check.
-7. **For slower walkers the metro is much further.** Only about 3% of older residents live within 700 m of a station.
+1. About 11% of residents live within a 15 minute walk of a metro station. The circle method gives 22%, an overcount of 1.1 million people.
+2. A circle of about 800 m gives the same coverage as a real 1,200 m walk (750 to 820 m, depending on the service).
+3. A typical walk to an everyday service is 40 to 50% longer than the straight line. Each additional 10 percentage points of dead ends adds about 1%.
+4. Nearly all the difference in walking distance between homes comes from how far away services are. Street layout has a much smaller effect.
+5. Part of the apparent service gap comes from missing map data. On OpenStreetMap, 67% of residents have all five everyday services within 15 minutes, and adding a second map raises this to 78%. In Darus Salam the share rises from 65% to 87%.
+6. Nine thanas with 3.1 million people stay low on both maps, including Demra, Khilkhet, Jatrabari and Kadamtali. A field check would be most useful there.
+7. About 3% of older residents live within 700 m of a metro station, the distance used here for slower walkers.
 
 ![Metro walking access](figures/metro_map.png)
 ![Circle or walk](figures/circle_or_walk.png)
@@ -50,15 +50,15 @@ The range comes from redrawing whole thanas (bootstrap). It covers differences b
 
 The metro share moves between 8% and 15%, and the circle is always 1.7 to 2.5 times larger.
 
-## What recent research adds
+## Tests based on recent studies
 
-Three ideas from studies published in 2025 and 2026 are applied here:
+Three approaches from recent studies and UN guidance are applied:
 
-| Idea | What was done | Result |
+| Approach | Application | Result |
 |---|---|---|
-| Test the map itself ([Boeing et al., 2026](https://arxiv.org/pdf/2610.27390)) | Added Overture Maps, which is built mostly from business pages, and recalculated every walk | 67% rises to 78%. It is 72% to 81% depending on how strictly places are filtered |
+| Compare two maps ([Boeing et al., 2026](https://arxiv.org/pdf/2610.27390)) | Added Overture Maps, which is built mostly from business pages, and recalculated every walk | 67% rises to 78%. It is 72% to 81% depending on how strictly places are filtered |
 | Use the distance in the UN indicator, 1,000 m to metro ([UN metadata](https://unstats.un.org/sdgs/metadata/files/Metadata-11-02-01.pdf)) | Counted residents at 700, 1,000 and 1,200 m for all 16 stations | 8% of residents at 1,000 m. A walk reaches 19% to 56% of the people in a station's 1,200 m circle |
-| One speed does not fit everyone ([Dong et al., 2026](https://trid.trb.org/View/2710228)) | Used 700 m for residents aged 60 or over | All five services: 79% of older residents at 1,200 m, 54% at 700 m |
+| Shorter walk for older residents ([Dong et al., 2026](https://trid.trb.org/View/2710228)) | Used 700 m for residents aged 60 or over | All five services: 79% of older residents at 1,200 m, 54% at 700 m |
 
 The 700 m walk was measured in Shanghai, so it is a scenario for Dhaka. Older residents are placed using one share for each thana, not their real addresses. Full tables: [stations](results/metro_stations.csv), [thanas on two maps](results/two_maps_by_thana.csv), [older residents](results/older_residents.csv).
 
@@ -74,11 +74,11 @@ The 700 m walk was measured in Shanghai, so it is a scenario for Dhaka. Older re
 | City boundaries | [Subnational boundaries](https://data.humdata.org/dataset/cod-ab-bgd) | CC BY-IGO |
 | Thana boundaries, 2011 | [U.S. Census Bureau](https://data.humdata.org/dataset/bangladesh-subnational-boundaries-and-tabular-data) | CC BY |
 
-The grid alone puts too many people in some thanas (183,000 in Shahbagh, against 68,000 in the estimates). The thana estimates add up to 12.6 million, more than the census counted. So the grid sets the location within a thana, the estimates set the split between thanas, and the census sets each city's total.
+The grid alone puts too many people in some thanas (183,000 in Shahbagh, against 68,000 in the estimates). The thana estimates add up to 12.6 million, more than the census counted. The grid is therefore used only for location within a thana, the estimates for the split between thanas, and the census for each city's total.
 
 `data/dhaka_access.gpkg` is built from OpenStreetMap, so it is shared under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/). © OpenStreetMap contributors. The separate `places_overture` layer keeps its own licences, listed for each place.
 
-Overture places with a confidence under 0.6 are not used. Spots shared by 8 or more places are removed too (23% of all places), because they are usually a default location and not an address.
+Overture places with a confidence under 0.6 are not used. Spots shared by 8 or more places are removed too (23% of all places), because they are usually a default location.
 
 ## Methods
 
@@ -88,28 +88,28 @@ Overture places with a confidence under 0.6 are not used. Spots shared by 8 or m
 | Walking distance | Dijkstra shortest paths from 28,903 blocks of homes to the nearest service of each kind |
 | Database | GeoPackage (SQLite) with seven linked tables and spatial indexes. Questions in [queries.sql](src/queries.sql) |
 | Street pattern | Junction density, dead ends and street direction (entropy) for each thana |
-| What lengthens a walk | Regression on 961 squares of 500 m, with clustered errors, Moran's I and a block bootstrap |
-| Distance or layout? | Exact split of the variance of log walking distance |
+| Factors that lengthen a walk | Regression on 961 squares of 500 m, with clustered errors, Moran's I and a block bootstrap |
+| Distance and street layout | Exact split of the variance of log walking distance |
 
 Walking speed is 4.8 km/h, so 15 minutes is 1,200 m. Motorways are left out. Streets and services up to 2.5 km outside the city are kept, so homes near the edge are treated fairly.
 
 ## Limits
 
 - OpenStreetMap is made by volunteers. Missing shops lower access, and missing lanes make walks look longer.
-- Both maps can miss the same small shop. "Low on both maps" is a reason to visit, not proof that services are missing.
-- Distance is not comfort. Footpath quality, crossings, heat, flooding, safety and gates are not in the data.
+- Both maps can miss the same small shop. A low score on both maps therefore does not prove that services are missing.
+- Footpath quality, crossings, heat, flooding, safety and gates are not in the data.
 - Metro stations are single points, not entrances. Moving them 100 m closer raises the share from 11% to 13%.
-- The regression shows associations. It does not say what would happen if a dead end were opened.
+- The regression shows associations and cannot predict the effect of opening a dead end.
 - Thanas use 2011 boundaries, so newer ones such as Banani and Bhatara are inside older ones.
 
 ## Notebooks
 
-| Notebook | Question |
+| Notebook | Topic |
 |---|---|
-| [1. Street network](notebooks/01_street_network.ipynb) | How do street patterns differ across Dhaka? |
-| [2. Spatial SQL](notebooks/02_spatial_sql.ipynb) | Can one small database answer planning questions? |
-| [3. Statistics](notebooks/03_statistics.ipynb) | What makes a walk longer than it looks? |
-| [4. Two maps and slower walkers](notebooks/04_two_maps_and_slower_walkers.ipynb) | Can we trust the map, and who walks slower? |
+| [1. Street network](notebooks/01_street_network.ipynb) | Street patterns across Dhaka |
+| [2. Spatial SQL](notebooks/02_spatial_sql.ipynb) | Planning queries on a spatial database |
+| [3. Statistics](notebooks/03_statistics.ipynb) | Factors that lengthen a walk |
+| [4. Two maps and slower walkers](notebooks/04_two_maps_and_slower_walkers.ipynb) | Comparing two maps, and access for older residents |
 
 The statistical methods follow *An Introduction to Statistical Learning with Python* (James and others, 2023).
 

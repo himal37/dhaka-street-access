@@ -55,7 +55,7 @@ def by_service(L, people):
 
 
 def circle_radius(walk, straight, people, limit=LIMIT_M):
-    """How big a circle gives the same coverage as a real walk of this length?"""
+    """Radius of the circle that gives the same coverage as a real walk of this length."""
     radii, out = np.arange(300, limit + 1, 10), {}
     for s in walk:
         target = share(walk[s] <= limit, people)
@@ -148,7 +148,7 @@ def squares(L, side=500):
 
 
 def morans_i(values, points, reach=750, tries=999):
-    """Do neighbouring squares have similar values? Tested by shuffling."""
+    """Moran's I for neighbouring squares, with a p-value from shuffling."""
     pairs = cKDTree(points).query_pairs(reach, output_type="ndarray")
     a, b = np.r_[pairs[:, 0], pairs[:, 1]], np.r_[pairs[:, 1], pairs[:, 0]]
     z = np.asarray(values) - np.mean(values)
@@ -180,7 +180,7 @@ def regressions(d):
 
 
 def checks(L):
-    """Do the results survive other choices, and missing map data?"""
+    """Repeat the main results with other assumptions and with missing map data."""
     h, base = L["homes"], L["homes"]["people"]
     net, W, C = Network(L["streets"]), L["walk_m"], L["straight_m"]
     snapped, here = net.snap(xy(h)), xy(h)

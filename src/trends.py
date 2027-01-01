@@ -1,8 +1,8 @@
-"""Three questions taken from recent research on walking access.
+"""Three tests based on recent research on walking access.
 
-1. Is a low score a gap in the city or a gap in the map?  Compare two independent maps.
-2. What does each metro station reach?                    Use several walking distances.
-3. Who is left out if everyone is given the same speed?   Use a shorter walk for older residents.
+1. Missing services or missing map data: compare two independent maps.
+2. Reach of each metro station: use several walking distances.
+3. Older residents: use a shorter walk.
 """
 import json
 
